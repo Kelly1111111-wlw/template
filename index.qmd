@@ -184,11 +184,11 @@ The results show that temperature trends were different across months. In Januar
 
 ### Spatial patterns and impervious surface changes
 
-![Figure 2. Spatial temperature trends and impervious surface changes.](figures/Figure2_Temperature_Urbanization_Map.png)
-Figure 2 shows the spatial distribution of temperature trends and impervious surface changes across Western New York. The colors represent temperature trends, and the circle sizes represent impervious surface changes. The results show that temperature trends and urbanization changes varied between stations.
+![Figure 2. Impervious surface percentages in 2001 and 2025.](figures/Figure3_Impervious_Change.png)
+Figure 2 compares impervious surface percentages in 2001 and 2025. Some stations had higher impervious surface percentages than others, and the changes were different across locations.
 
-![Figure 3. Impervious surface percentages in 2001 and 2025.](figures/Figure3_Impervious_Change.png)
-Figure 3 compares impervious surface percentages in 2001 and 2025. Some stations had higher impervious surface percentages than others, and the changes were different across locations.
+![Figure 3. Spatial temperature trends and impervious surface changes.](figures/Figure2_Temperature_Urbanization_Map.png)
+Figure 3 shows the spatial distribution of temperature trends and impervious surface changes across Western New York. The colors represent temperature trends, and the circle sizes represent impervious surface changes. The results show that temperature trends and urbanization changes varied between stations.
 
 ### Relationship between impervious surface changes and temperature trends
 
