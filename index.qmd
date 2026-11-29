@@ -41,11 +41,11 @@ This project examines temperature trends in five counties in Western New York fr
 
 This project uses three main datasets: temperature, impervious surface, and county boundary data. Daily temperature records from 2001 to 2025 were downloaded from the NOAA Global Historical Climatology Network-Daily (GHCN-Daily).  Impervious surface data for 2001 and 2025 were obtained from the National Land Cover Database (NLCD). County boundaries were obtained from the U.S. Census Bureau to select weather stations within the five counties in Western New York.
 
-::: {layout-ncol=2}
+::: {.data-examples layout-ncol=2}
 
-![Example of NOAA GHCN-Daily temperature data.](figures/noaa-example.png){width="100%"}
+![Example of NOAA GHCN-Daily temperature data.](figures/noaa-example.png){height="250px" fig-align="center"}
 
-![Example of NLCD fractional impervious surface data.](figures/nlcd-example.png){width="100%"}
+![Example of NLCD fractional impervious surface data.](figures/nlcd-example.png){height="250px" fig-align="center"}
 
 :::
 
