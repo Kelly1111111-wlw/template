@@ -83,7 +83,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-572ae097587d2dd127cf956e26876fee.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-4a009abaa5e012512fc3d796a9f11bde.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -217,7 +217,7 @@ Figure&nbsp;1: Study area and weather station locations in Western New York.
 </section>
 <section id="materials-and-methods" class="level1">
 <h1>Materials and methods</h1>
-<p>This project uses three main datasets: temperature, impervious surface, and county boundary data. Daily temperature records from 2001 to 2025 were downloaded from the NOAA Global Historical Climatology Network-Daily (GHCN-Daily). County boundaries were obtained from the U.S. Census Bureau to select weather stations within the five counties in Western New York. Impervious surface data for 2001 and 2025 were obtained from the National Land Cover Database (NLCD).</p>
+<p>This project uses three main datasets: temperature, impervious surface, and county boundary data. Daily temperature records from 2001 to 2025 were downloaded from the NOAA Global Historical Climatology Network-Daily (GHCN-Daily). Impervious surface data for 2001 and 2025 were obtained from the National Land Cover Database (NLCD). County boundaries were obtained from the U.S. Census Bureau to select weather stations within the five counties in Western New York.</p>
 <p>For the temperature data, I first cleaned the daily records and removed missing or invalid values. Daily maximum temperature (TMAX) and minimum temperature (TMIN) were used to calculate average temperature (TAVG). The daily data were then converted into monthly averages. I kept months with at least 80% valid daily observations and stations with at least 95% monthly completeness. January, April, July, and October were selected to represent winter, spring, summer, and fall. Linear regression was used to calculate temperature trends for each station and month from 2001 to 2025.</p>
 <p>For the NLCD data, I created a 2 km buffer around each weather station and calculated the mean impervious surface percentage for both years. The difference between 2025 and 2001 was used to measure urbanization change.</p>
 <p>Finally, I combined the temperature trends and impervious surface changes using station IDs to examine their relationships.</p>
@@ -419,11 +419,17 @@ Table&nbsp;3: Statistical significance of maximum temperature trends.
 </div>
 <p>The results show that temperature trends were different across months. In January and April, none of the nine stations showed significant temperature trends. In July, five stations showed significant warming in TAVG, while four stations showed significant warming in both TMIN and TMAX. October had the most significant warming in TAVG (8 stations) and TMAX (9 stations), but only two stations showed significant warming in TMIN. Overall, significant warming was mainly observed in July and October, especially for maximum temperature in October.</p>
 <p><img src="figures/Figure1_TAVG_Trends.png" class="img-fluid" alt="Figure 1. Average temperature trends across four representative months."> Figure 1 shows the average temperature (TAVG) trends for four representative months from 2001 to 2025. Most weather stations showed warming trends, but the warming rates were different across months. October had the strongest warming, while April showed the weakest warming.</p>
+</section>
+</section>
+<section id="spatial-patterns-and-impervious-surface-changes" class="level3">
+<h3 class="anchored" data-anchor-id="spatial-patterns-and-impervious-surface-changes">Spatial patterns and impervious surface changes</h3>
 <p><img src="figures/Figure2_Temperature_Urbanization_Map.png" class="img-fluid" alt="Figure 2. Spatial temperature trends and impervious surface changes."> Figure 2 shows the spatial distribution of temperature trends and impervious surface changes across Western New York. The colors represent temperature trends, and the circle sizes represent impervious surface changes. The results show that temperature trends and urbanization changes varied between stations.</p>
 <p><img src="figures/Figure3_Impervious_Change.png" class="img-fluid" alt="Figure 3. Impervious surface percentages in 2001 and 2025."> Figure 3 compares impervious surface percentages in 2001 and 2025. Some stations had higher impervious surface percentages than others, and the changes were different across locations.</p>
+</section>
+<section id="relationship-between-impervious-surface-changes-and-temperature-trends" class="level3">
+<h3 class="anchored" data-anchor-id="relationship-between-impervious-surface-changes-and-temperature-trends">Relationship between impervious surface changes and temperature trends</h3>
 <p><img src="figures/Figure4_Regression_Urban_Temperature.png" class="img-fluid" alt="Figure 4. Relationship between impervious surface changes and temperature trends."> Figure 4 shows the relationship between impervious surface changes and TAVG trends. January and April showed almost no relationship. July showed a negative relationship (r = -0.735, p = 0.024), while October also showed a negative but weaker relationship. Overall, greater increases in impervious surfaces were not always associated with stronger warming.</p>
 <p><img src="figures/Figure5_TMIN_vs_TMAX_Trends.png" class="img-fluid" alt="Figure 5. Comparison of TMIN and TMAX trends."> Figure 5 compares TMIN and TMAX trends across four months. In January and April, TMIN increased faster than TMAX at most stations. July showed mixed results, while October showed the opposite pattern. The circle sizes also show impervious surface changes, but there is no clear pattern between these changes and the differences in TMIN and TMAX trends.</p>
-</section>
 </section>
 </section>
 <section id="conclusions" class="level1">
