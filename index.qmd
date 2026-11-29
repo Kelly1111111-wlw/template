@@ -8,12 +8,15 @@ format:
     css: styles.css
 ---
 
+
 # Introduction
 
-Rising temperatures are a major concern under global climate change, but warming can also be influenced by local
-factors. Urbanization is one such factor, as the expansion of impervious surfaces such as roads, buildings, and parking lots may affect local temperatures. These surfaces can absorb and store heat, which may make urban areas warmer than surrounding rural areas.
+:::: {.columns}
 
-Western New York is an interesting area for studying these changes because it includes both urban and rural areas. The study area includes five counties in Western New York: Erie, Niagara, Chautauqua, Cattaraugus, and Allegany. These counties have different levels of development, providing an opportunity to examine the relationship between warming and urbanization. Temperature changes may also vary across different months, and minimum and maximum temperatures may not increase at the same rate.
+::: {.column width="58%"}
+Rising temperatures are a major concern under global climate change, but warming can also be influenced by local factors. Urbanization is one such factor, as the expansion of impervious surfaces such as roads, buildings, and parking lots may affect local temperatures. These surfaces can absorb and store heat, while the loss of vegetation can reduce natural cooling. As a result, urban areas may become warmer than surrounding rural areas, a phenomenon known as the urban heat island effect (U.S. Environmental Protection Agency, 2008).
+
+Western New York is an interesting area for studying these changes because it includes both urban and rural areas. The study area includes five counties in Western New York: Erie, Niagara, Chautauqua, Cattaraugus, and Allegany. These counties have different levels of development, providing an opportunity to examine the relationship between warming and changes in impervious surfaces. Temperature changes may also vary across different months, and minimum and maximum temperatures may not increase at the same rate.
 
 This project examines temperature trends in five counties in Western New York from 2001 to 2025. It focuses on three research questions:
 
@@ -22,6 +25,17 @@ This project examines temperature trends in five counties in Western New York fr
 2. Did weather stations with greater increases in impervious surfaces show stronger warming trends?
 
 3. How did minimum temperature (TMIN) trends compare with maximum temperature (TMAX) trends across different months, and how did these differences vary with impervious surface changes?
+:::
+
+::: {.column width="4%"}
+:::
+
+::: {.column width="38%"}
+![Study area and weather station locations in Western New York.](figures/study_area.png){#fig-study-area width="100%"}
+:::
+
+::::
+
 
 # Materials and methods
 
@@ -189,3 +203,5 @@ One limitation of this study is the small number of weather stations. In future 
 2. Multi-Resolution Land Characteristics Consortium (MRLC). (2026). Annual National Land Cover Database (NLCD): Fractional Impervious Surface. https://www.mrlc.gov/
 
 3. U.S. Census Bureau. (2024). 2024 TIGER/Line Shapefiles: County and Equivalent Entities. https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.2024.html
+
+4. U.S. Environmental Protection Agency (EPA). (2008). Reducing Urban Heat Islands: Compendium of Strategies. https://www.epa.gov/heatislands/guide-reducing-heat-islands
