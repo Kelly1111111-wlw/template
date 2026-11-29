@@ -1,5 +1,5 @@
 ---
-title: "Seasonal Temperature Trends and Urbanization Relationships around Buffalo, NY(2001–2025)"
+title: "Seasonal Temperature Trends and Impervious Surface Changes in Western New York (2001–2025)"
 author: Linwei Wu
 date: 11/01/2026
 date-format: long
