@@ -37,7 +37,7 @@ This project examines temperature trends in five counties in Western New York fr
 
 3. How did minimum temperature (TMIN) trends compare with maximum temperature (TMAX) trends across different months, and how did these differences vary with impervious surface changes?
 
-# Materials and methods
+# Datasets and methods
 
 This project uses three main datasets: temperature, impervious surface, and county boundary data. Daily temperature records from 2001 to 2025 were downloaded from the NOAA Global Historical Climatology Network-Daily (GHCN-Daily).  Impervious surface data for 2001 and 2025 were obtained from the National Land Cover Database (NLCD). County boundaries were obtained from the U.S. Census Bureau to select weather stations within the five counties in Western New York.
 
@@ -56,29 +56,6 @@ For the NLCD data, I created a 2 km buffer around each weather station and calcu
 Finally, I combined the temperature trends and impervious surface changes using station IDs to examine their relationships.
 
 (Python was used to download and clean the data, calculate temperature trends, and process impervious surface data. R was used to analyze the relationships and create figures. All scripts are organized in the code/ folder, and the Readme.txt file explains the purpose and order of each script.)
-
-# Data
-
-The temperature and impervious surface datasets were processed using Python. The processed CSV files are stored in the `data/processed/` folder. Here I use R to load and combine these datasets for further analysis.
-
-```{r}
-#| message: false
-#| warning: false
-
-library(tidyverse)
-
-# Load temperature trends from NOAA
-temp <- read_csv("data/processed/station_temperature_trends.csv")
-
-# Load impervious surface data from NLCD
-imp <- read_csv("data/processed/station_impervious_change.csv")
-
-# Merge the two datasets using station ID
-df <- inner_join(temp, imp, by = "station_id")
-
-# Display the first six rows
-head(df)
-```
 
 # Results
 
@@ -204,9 +181,9 @@ This project examined temperature trends and urbanization changes in five counti
 
 I expected that weather stations with greater increases in impervious surfaces might show stronger warming trends. However, the results did not show a consistent positive relationship. July even showed a significant negative relationship between impervious surface changes and average temperature trends. This suggests that the relationship between urbanization and temperature change may be more complicated than expected. Other factors, such as local land cover, elevation, and distance from the Great Lakes, may also affect temperature trends.
 
-The comparison between TMIN and TMAX showed that minimum temperatures increased faster in January and April at most stations, while maximum temperatures increased faster in October. This suggests that daytime and nighttime temperature trends may be different across months.
+The comparison between TMIN and TMAX showed that minimum temperatures increased faster in January and April at most stations, while maximum temperatures increased faster in October. This suggests that TMIN and TMAX temperature trends may be different across months.
 
-One limitation of this study is the small number of weather stations. In future work, I would like to include more stations and consider other environmental factors. I also plan to use more land cover data from different years to better understand the relationship between urbanization and local temperature changes.
+One limitation of this study is the small number of weather stations. In future work, I would like to include more stations and consider other environmental factors. I would also like to extend the study period to better understand long-term temperature trends. I also plan to use more land cover data from different years to better understand the relationship between urbanization and local temperature changes.
 
 # References
 
