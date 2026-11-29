@@ -43,9 +43,9 @@ This project uses three main datasets: temperature, impervious surface, and coun
 
 ::: {layout-ncol=2}
 
-![Example of NOAA GHCN-Daily temperature data.](data/raw/noaa/example.png){width="100%"}
+![Example of NOAA GHCN-Daily temperature data.](figures/noaa-example.png){width="100%"}
 
-![Example of NLCD fractional impervious surface data.](data/raw/nlcd/example.png){width="100%"}
+![Example of NLCD fractional impervious surface data.](figures/nlcd-example.png){width="100%"}
 
 :::
 
