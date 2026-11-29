@@ -84,7 +84,10 @@ head(df)
 
 ### Statistical Significance of Temperature Trends
 
-I used p-values to evaluate the statistical significance of temperature trends. A trend was considered statistically significant when the p-value was less than 0.05.
+![Figure 1. Average temperature trends across four representative months.](figures/Figure1_TAVG_Trends.png)
+Figure 1 shows the average temperature (TAVG) trends for four representative months from 2001 to 2025. Most weather stations showed warming trends, but the warming rates were different across months. October had the strongest warming, while April showed the weakest warming.
+
+Also, I used p-values to evaluate the statistical significance of temperature trends. A trend was considered statistically significant when the p-value was less than 0.05.
 
 ```{r}
 #| echo: false
@@ -178,9 +181,6 @@ trend_summary %>%
 ```
 
 The results show that temperature trends were different across months. In January and April, none of the nine stations showed significant temperature trends. In July, five stations showed significant warming in TAVG, while four stations showed significant warming in both TMIN and TMAX. October had the most significant warming in TAVG (8 stations) and TMAX (9 stations), but only two stations showed significant warming in TMIN. Overall, significant warming was mainly observed in July and October, especially for maximum temperature in October.
-
-![Figure 1. Average temperature trends across four representative months.](figures/Figure1_TAVG_Trends.png)
-Figure 1 shows the average temperature (TAVG) trends for four representative months from 2001 to 2025. Most weather stations showed warming trends, but the warming rates were different across months. October had the strongest warming, while April showed the weakest warming.
 
 ### Spatial patterns and impervious surface changes
 
