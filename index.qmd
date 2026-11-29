@@ -18,13 +18,6 @@ Rising temperatures are a major concern under global climate change, but warming
 
 Western New York is an interesting area for studying these changes because it includes both urban and rural areas. The study area includes five counties in Western New York: Erie, Niagara, Chautauqua, Cattaraugus, and Allegany. These counties have different levels of development, providing an opportunity to examine the relationship between warming and changes in impervious surfaces. Temperature changes may also vary across different months, and minimum and maximum temperatures may not increase at the same rate.
 
-This project examines temperature trends in five counties in Western New York from 2001 to 2025. It focuses on three research questions:
-
-1. How did temperature trends change across four representative months: January, April, July, and October?
-
-2. Did weather stations with greater increases in impervious surfaces show stronger warming trends?
-
-3. How did minimum temperature (TMIN) trends compare with maximum temperature (TMAX) trends across different months, and how did these differences vary with impervious surface changes?
 :::
 
 ::: {.column width="4%"}
@@ -36,6 +29,13 @@ This project examines temperature trends in five counties in Western New York fr
 
 ::::
 
+This project examines temperature trends in five counties in Western New York from 2001 to 2025. It focuses on three research questions:
+
+1. How did temperature trends change across four representative months: January, April, July, and October?
+
+2. Did weather stations with greater increases in impervious surfaces show stronger warming trends?
+
+3. How did minimum temperature (TMIN) trends compare with maximum temperature (TMAX) trends across different months, and how did these differences vary with impervious surface changes?
 
 # Materials and methods
 
